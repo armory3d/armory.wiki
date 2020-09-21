@@ -12,3 +12,18 @@ sudo apt install libxcursor-dev
 sudo apt install libvulkan-dev
 sudo apt install libgtk-3-dev
 ```
+
+For Fedora and similar based systems:
+```
+sudo dnf install make
+sudo dnf install clang
+sudo dnf install libXinerama-devel
+sudo dnf install libXrandr-devel
+sudo dnf install alsa-lib-devel
+sudo apt install libXi-devel
+sudo dnf install mesa-libGL-devel
+sudo dnf install libXcursor-devel
+sudo apt install vulkan-devel
+sudo dnf install gtk3-devel
+sudo dnf install libstdc++-static
+```
