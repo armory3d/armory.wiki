@@ -11,6 +11,7 @@ sudo apt install libgl-dev
 sudo apt install libxcursor-dev
 sudo apt install libvulkan-dev
 sudo apt install libgtk-3-dev
+sudo apt install libudev-dev
 ```
 
 For Fedora and similar based systems:
@@ -26,4 +27,5 @@ sudo dnf install libXcursor-devel
 sudo apt install vulkan-devel
 sudo dnf install gtk3-devel
 sudo dnf install libstdc++-static
+sudo dnf install libudev-devel
 ```
