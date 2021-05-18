@@ -2,6 +2,8 @@
 
 ## Shaders
 
-The shader source code is written in GLSL with the exception of matrix multiplication. To multiply matrices, use the `mul` function.
+The shader source code is written in GLSL with a few exceptions.
 
-`A * B` -> `mul(B, A)`
+- To multiply matrices, use the `mul` function: `A * B` -> `mul(B, A)`
+
+- Use `atan2` function for two value arctangent: `atan(x, y)` -> `atan2(y, x)`
