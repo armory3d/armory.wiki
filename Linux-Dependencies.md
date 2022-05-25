@@ -5,5 +5,5 @@ sudo apt install make clang libxinerama-dev libxrandr-dev libasound2-dev libxi-d
 
 For Fedora and similar based systems:
 ```
-sudo dnf install make clang libXinerama-devel libXrandr-devel alsa-lib-devel libXi-devel mesa-libGL-devel libXcursor-devel vulkan-devel gtk3-devel libstdc++-static libudev-devel
+sudo dnf install make clang libXinerama-devel libXrandr-devel alsa-lib-devel libXi-devel mesa-libGL-devel libXcursor-devel vulkan-devel gtk3-devel libstdc++-static libudev-devel wayland-protocols-devel
 ```
