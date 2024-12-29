@@ -7,7 +7,7 @@ alang is a TypeScript to C transpiler. A small subset of TypeScript is supported
 
 `alang.js`: TS transpiler written in JS. This is used during amake build process to translate `alang.ts` (see below) into C.
 
-`alang.ts`: transpiler written in TS itself. It is a part of amake binary and is used to transpile all `.ts` files contained in the project.
+`alang.ts`: Transpiler written in TS itself. It is a part of amake binary and is used to transpile all `.ts` files contained in the project.
 
 ```ts
 // TS
@@ -43,8 +43,8 @@ void add(point_t *a, point_t *b) {
 }
 
 void main() {
-	point_t *a = GC_ALLOC_INIT(point_t, { x: 1.0, y: 2.0 });
-	point_t *b = GC_ALLOC_INIT(point_t, { x: 3.0, y: 4.0 });
+	point_t *a = GC_ALLOC_INIT(point_t, { .x = 1.0, .y = 2.0 });
+	point_t *b = GC_ALLOC_INIT(point_t, { .x = 3.0, .y = 4.0 });
 	add(a, b);
 }
 ```
