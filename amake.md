@@ -6,6 +6,6 @@
 
 [`alang.ts / alang.js`](https://github.com/armory3d/armortools/wiki/alang): Converts a subset of TypeScript into C.
 
-`quick.js`: An embedded JavaScript engine, which is used to run the `make.js` file (see below).
+`quickjs`: An embedded JavaScript engine, which is used to run the `make.js` file (see below).
 
 `make.js`: Handles processing of `project.js` files and creating project files for desired target, e.g. a Visual Studio solution.
