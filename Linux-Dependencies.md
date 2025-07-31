@@ -1,4 +1,4 @@
 For the compilation to succeed you might need to install some additional packages. For Debian/Ubuntu based distributions this typically looks like:
 ```
-sudo apt install make clang libxinerama-dev libxrandr-dev libasound2-dev libxi-dev mesa-common-dev libxcursor-dev libvulkan-dev libgtk-3-dev libudev-dev
+sudo apt install make clang libvulkan-dev libgtk-3-dev libudev-dev libasound2-dev
 ```
